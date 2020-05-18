@@ -15,5 +15,5 @@
  * 용어2-1
 # 문서링크
 [Test] (https://github.com/zcxz1432/study)
-[미생성문서1] (https://github.com/zcxz1432/wiki/미생성)
+[미생성문서1] (https://github.com/zcxz1432/study/wiki/미생성)
 [[미생성문서2]]
